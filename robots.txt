@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://aditya-pratap-singh-portfolio.onrender.com/sitemap.xml
