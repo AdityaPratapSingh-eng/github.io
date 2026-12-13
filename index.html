@@ -145,6 +145,73 @@ main>section:not(#leetcode):not(#contact)>.wrap{background:rgba(13,14,14,.84);ba
 @media(max-width:760px){.achievement-book{padding:12px}.achievement-book::before{display:none}.book-spread{grid-template-columns:1fr;gap:12px}.book-page{min-height:0;padding:30px 28px}.book-page-left,.book-page-right{border-radius:9px;box-shadow:0 8px 20px rgba(26,17,12,.12)}.book-page-left.is-current,.book-page-right.is-current{transform:translateY(-2px)}.book-page-foot{margin-top:22px}.book-reading-status{margin-top:1px}}
 @media(max-width:480px){.book-topline{font-size:.57rem;letter-spacing:.1em}.book-page{padding:26px 24px}.book-page::before{inset:10px}.book-page-number{right:22px;top:18px;font-size:2.7rem}.book-page h3{font-size:2.25rem}.book-entries li{grid-template-columns:23px minmax(0,1fr);gap:7px}.book-controls{gap:7px}.book-control-label{flex-basis:100%;text-align:center}.book-tab{padding:8px 10px}}
 @media(prefers-reduced-motion:reduce){.book-page,.book-tab{transition:none}.book-page-turn{animation:none!important}}
+/* Mobile refinements */
+@media(max-width:760px){
+  html{scroll-padding-top:76px}
+  .wrap{width:calc(100% - 32px)}
+  .topbar .nav{min-height:0;gap:5px;padding:10px 0}
+  .topbar .brand{font-size:1.25rem}
+  .nav-links{width:100%;max-width:100%;gap:14px;padding:8px 0;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+  .nav-links li{flex:0 0 auto}
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:40px 0 54px;gap:24px}
+  .hero-content,.hero-aside{width:100%;min-width:0}
+  .hero-aside{padding:20px}
+  .rotating-word{min-width:0}
+  .hero-role{line-height:1.35}
+  .hero-copy{max-width:100%;font-size:1rem}
+  .hero-meta .pill{max-width:100%;white-space:normal}
+  .actions{width:100%}
+  .actions .button{flex:1 1 180px}
+  section{padding:50px 0}
+  main>section:not(#leetcode):not(#contact){padding:24px 0}
+  main>section:not(#leetcode):not(#contact)>.wrap{padding:22px;border-radius:18px}
+  .section-head{align-items:flex-start;flex-direction:column;gap:10px;margin-bottom:22px}
+  .section-head h2{font-size:clamp(1.9rem,8vw,2.7rem)}
+  .section-head p{max-width:none}
+  .about-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .about-photo{width:100%;max-width:none;min-height:300px}
+  .about-photo img{min-height:300px;object-position:center 62%;transform:none}
+  .about-text{min-width:0;font-size:.97rem}
+  .profile-snapshot{grid-template-columns:1fr;gap:12px;padding:18px}
+  .skills-grid,.projects{grid-template-columns:minmax(0,1fr);gap:12px}
+  .project:first-child,.project:last-child{grid-column:auto}
+  .project-title{flex-wrap:wrap}
+  .project h3{min-width:0;overflow-wrap:anywhere}
+  .education{grid-template-columns:minmax(0,1fr) auto}
+  .leetcode{grid-template-columns:minmax(0,1fr);gap:20px;padding:24px}
+  .contact{padding:24px;gap:22px}
+  .contact-actions{justify-content:flex-start;width:100%}
+  .contact-actions .button{flex:1 1 calc(50% - 10px)}
+  .contact-info a{overflow-wrap:anywhere}
+  .footer-row{align-items:flex-start;flex-direction:column}
+  .socials{flex-wrap:wrap}
+  img,svg{max-width:100%}
+}
+@media(max-width:420px){
+  .wrap{width:calc(100% - 24px)}
+  .nav-links{gap:11px;font-size:.82rem}
+  .hero h1{font-size:clamp(2.7rem,12.5vw,3.45rem);line-height:.95}
+  .hero-role{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 7px;font-size:1.15rem}
+  .hero-aside{padding:17px}
+  .hero-details .detail{gap:10px}
+  .hero-details .detail strong{overflow-wrap:anywhere}
+  .hero-meta{gap:8px}
+  .actions .button{flex:1 1 100%}
+  main>section:not(#leetcode):not(#contact)>.wrap{padding:18px}
+  .panel{padding:18px}
+  .about-photo,.about-photo img{min-height:280px}
+  .profile-snapshot{padding:16px}
+  .profile-snapshot .quick-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .profile-snapshot .quick-stats div{padding:0 6px}
+  .profile-snapshot .quick-stats strong{font-size:1.25rem}
+  .profile-snapshot .quick-stats span{font-size:.64rem}
+  .education{grid-template-columns:1fr}
+  .education .date{white-space:normal}
+  .lc-numbers{gap:8px}
+  .lc-number{padding:13px}
+  .book-page{padding:24px 20px}
+  .contact-actions .button{flex-basis:100%}
+}
 </style>
 </head>
 <body>
