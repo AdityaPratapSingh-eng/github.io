@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101111">
-<title>Aditya Pratap Singh | Java &amp; Backend Developer</title>
+<meta name="theme-color" content="#090b17">
+<title>Aditya Pratap Singh | Developer Portfolio · Vice City Edition</title>
 <meta name="author" content="Aditya Pratap Singh">
 <meta name="description" content="Official portfolio of Aditya Pratap Singh, Computer Science student at Acropolis Institute of Technology and Research, Indore. Explore his Java, Spring Boot, Flutter, backend projects, achievements, and competitive programming work.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="google-site-verification" content="wWPhdDFt0VOAU12s_SvN12qqj3ZxfPQRuChs9UMzvhg" />
 <link rel="canonical" href="https://aditya-pratap-singh-portfolio.onrender.com/">
-<meta property="og:title" content="Aditya Pratap Singh | Java &amp; Backend Developer">
+<meta property="og:title" content="Aditya Pratap Singh | Developer Portfolio · Vice City Edition">
 <meta property="og:description" content="Official portfolio of Aditya Pratap Singh: Computer Science student, Java and Spring Boot developer, project builder, and competitive programming enthusiast in Indore, India.">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Aditya Pratap Singh · Portfolio">
@@ -21,7 +21,7 @@
 <meta property="profile:last_name" content="Singh">
 <meta property="profile:username" content="AdityaPratapSingh-eng">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Aditya Pratap Singh | Java &amp; Backend Developer">
+<meta name="twitter:title" content="Aditya Pratap Singh | Developer Portfolio · Vice City Edition">
 <meta name="twitter:description" content="Official portfolio of Aditya Pratap Singh, a Computer Science student and Java/Spring Boot developer in Indore, India.">
 <meta name="twitter:image" content="https://aditya-pratap-singh-portfolio.onrender.com/about-teaching.jpeg">
 <meta name="twitter:image:alt" content="Aditya presenting a data structures lesson to classmates">
@@ -30,7 +30,7 @@
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   "url": "https://aditya-pratap-singh-portfolio.onrender.com/",
-  "dateModified": "2026-12-14",
+  "dateModified": "2026-12-17",
   "mainEntity": {
     "@type": "Person",
     "name": "Aditya Pratap Singh",
@@ -212,6 +212,124 @@ main>section:not(#leetcode):not(#contact)>.wrap{background:rgba(13,14,14,.84);ba
   .book-page{padding:24px 20px}
   .contact-actions .button{flex-basis:100%}
 }
+/* Vice City nights: a neon, open-world take on the portfolio. */
+:root{
+  color-scheme:dark;
+  --bg:#090b17;--paper:rgba(15,18,37,.92);--ink:#f8f2fa;--muted:#c0bbcd;
+  --line:rgba(221,199,247,.18);--green:#ff65ad;--green-dark:#d94391;
+  --lime:#72eee6;--blue:#72eee6;--shadow:0 24px 70px rgba(0,0,0,.42);--radius:19px
+}
+html{scroll-padding-top:92px}
+body{background:var(--bg);color:var(--ink)}
+body::before{
+  background:
+    linear-gradient(90deg,rgba(8,10,22,.97) 0%,rgba(8,10,22,.91) 31%,rgba(8,10,22,.54) 67%,rgba(8,10,22,.58) 100%),
+    linear-gradient(180deg,rgba(8,10,22,.08) 0%,rgba(8,10,22,.2) 42%,#090b17 100%),
+    url("vice-city-scene.svg") right top / min(1120px,92vw) min(100svh,880px) no-repeat,
+    radial-gradient(ellipse at 80% 20%,rgba(212,57,146,.2),transparent 53%),#090b17;
+  background-attachment:fixed,fixed,fixed,fixed
+}
+a:focus-visible{outline-color:var(--lime)}
+.topbar{background:rgba(9,11,23,.82);border-bottom-color:rgba(255,101,173,.24)}
+.topbar .brand{font-family:Impact,"Arial Narrow",sans-serif;font-size:1.55rem;letter-spacing:.035em;text-transform:uppercase}
+.brand span{color:var(--lime)}
+.nav-links{color:#e3deed}
+.nav-links a:hover,.nav-links .nav-cta{color:var(--lime)}
+.nav-links .nav-cta{padding:8px 13px;border:1px solid rgba(114,238,230,.48);border-radius:999px}
+.hero{position:relative;min-height:calc(100svh - 76px);padding:72px 0 92px;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:clamp(24px,5vw,72px)}
+.hero::after{content:"VICE CITY  /  PLAYER PROFILE  /  2026";bottom:28px;color:rgba(242,226,250,.72);font-size:.65rem;letter-spacing:.2em}
+.eyebrow,.section-kicker{color:var(--lime)}
+.eyebrow{font-size:.72rem;letter-spacing:.2em}
+.eyebrow::before{background:var(--lime);box-shadow:0 0 14px rgba(114,238,230,.85)}
+.hero h1{max-width:780px;margin:28px 0 22px;font-family:Impact,"Arial Narrow",sans-serif;font-size:clamp(4.2rem,9vw,8.6rem);font-weight:900;line-height:.78;letter-spacing:-.015em;text-transform:uppercase;text-shadow:0 5px 0 rgba(103,40,100,.75),0 16px 45px rgba(0,0,0,.42)}
+.hero h1 span{display:inline-block;margin-top:10px;color:#ff72af;-webkit-text-stroke:1px rgba(255,220,239,.36);text-shadow:0 0 24px rgba(255,77,163,.25),0 5px 0 rgba(91,35,91,.65)}
+.hero-role{color:#f2ecf6;font-size:clamp(1.25rem,2.4vw,1.8rem)}
+.rotating-word{color:var(--lime)}
+.hero-copy{max-width:590px;color:rgba(243,236,248,.82)}
+.hero-meta{gap:9px}
+.pill{background:rgba(16,20,42,.8);border-color:rgba(114,238,230,.25);color:#f6edf7;font-size:.79rem}
+.button{border-radius:999px;text-transform:uppercase;font-size:.78rem;letter-spacing:.07em}
+.button.primary{background:linear-gradient(115deg,#ff59a7,#ff8ba0);border-color:#ff79b3;color:#230d26;box-shadow:0 8px 25px rgba(255,78,163,.23)}
+.button.primary:hover{background:linear-gradient(115deg,#ff84c0,#ffc1a7)}
+.button.light{background:rgba(13,17,37,.78);border-color:rgba(114,238,230,.32);color:#ecf9fa}
+.hero-aside{align-self:center;padding:23px 25px;border:1px solid rgba(114,238,230,.3);border-radius:16px;background:linear-gradient(145deg,rgba(14,19,42,.82),rgba(36,17,47,.78));box-shadow:0 0 0 5px rgba(114,238,230,.035),var(--shadow)}
+.hero-side-label,.hero-current small{color:var(--lime)}
+.hero-details .detail{border-bottom-color:rgba(255,255,255,.12)}
+.hero-details .detail span{color:#aaa9c2}
+section{border-top-color:rgba(255,101,173,.14)}
+main>section:not(#leetcode):not(#contact){padding:30px 0}
+main>section:not(#leetcode):not(#contact)>.wrap{background:linear-gradient(145deg,rgba(14,17,35,.94),rgba(19,15,35,.9));border:1px solid rgba(221,199,247,.16);border-radius:23px;padding:clamp(24px,4vw,42px);box-shadow:var(--shadow)}
+.section-head{margin-bottom:26px}
+.section-head h2,.leetcode h2,.contact h2{font-family:Impact,"Arial Narrow",sans-serif;font-weight:500;letter-spacing:.005em;text-transform:uppercase}
+.section-head h2{font-size:clamp(2.3rem,4.7vw,4rem);line-height:.98;text-shadow:0 5px 0 rgba(65,31,73,.7)}
+.section-kicker{font-size:.68rem;letter-spacing:.18em}
+.section-kicker::before{font-family:ui-monospace,monospace;color:var(--green);opacity:.8}
+.section-kicker::after{width:48px;background:linear-gradient(90deg,var(--lime),transparent)}
+.panel{background:linear-gradient(145deg,rgba(28,29,54,.91),rgba(17,20,39,.93));border-color:rgba(221,199,247,.15);box-shadow:0 12px 32px rgba(0,0,0,.2)}
+.panel:hover{border-color:rgba(255,101,173,.5);box-shadow:0 18px 42px rgba(0,0,0,.32),0 0 26px rgba(255,75,163,.07)}
+.about-photo{border-color:rgba(114,238,230,.36)}
+.about-photo img{filter:saturate(.78) contrast(1.05)}
+.about-photo figcaption{border-color:rgba(114,238,230,.3);background:rgba(12,14,31,.84)}
+.about-text{color:var(--muted)}
+.detail,.education .date{color:var(--lime)}
+.skill-group h3{color:#a8a6c1}
+.chip{background:rgba(255,255,255,.055);border-color:rgba(221,199,247,.15);color:#f1ebf5}
+.project::before{color:rgba(255,101,173,.18)}
+.project:first-child{background:linear-gradient(130deg,rgba(102,36,91,.94),rgba(33,24,54,.96));border-color:rgba(255,101,173,.38);color:var(--ink)}
+.project:first-child p,.project:first-child ul{color:#e3d8e8}
+.project:first-child .project-mark{background:rgba(114,238,230,.14);color:var(--lime)}
+.project:first-child .stack span{background:rgba(255,255,255,.1);color:#c4fffb}
+.project-mark{background:rgba(255,101,173,.13);color:#ff9bc6}
+.stack span{background:rgba(114,238,230,.08);color:#a8f5f0}
+.project-cover{border-color:rgba(255,255,255,.17);background-color:#1a1833;box-shadow:inset 0 0 35px rgba(10,10,30,.15)}
+.project-cover::after{border-color:rgba(255,255,255,.28);box-shadow:0 0 0 24px rgba(255,255,255,.045),0 0 0 52px rgba(255,255,255,.03)}
+.project-cover strong{font-family:Impact,"Arial Narrow",sans-serif;font-size:clamp(2rem,4.3vw,3.25rem);font-weight:500;letter-spacing:.01em;text-shadow:0 3px 0 rgba(0,0,0,.3)}
+.project-cover small{color:var(--lime)}
+.cover-abhaya{background:linear-gradient(125deg,#7b245f,#21152f 77%)}
+.cover-url{background:linear-gradient(125deg,#13636a,#17233a 77%)}
+.cover-crud{background:linear-gradient(125deg,#50307b,#1b1c3a 77%)}
+.cover-gym{background:linear-gradient(125deg,#a13d6a,#32203f 77%)}
+.youtube-link{border-color:rgba(255,101,173,.28);background:linear-gradient(110deg,rgba(211,70,123,.16),rgba(114,238,230,.055))}
+.youtube-copy strong{color:var(--ink)}
+.youtube-arrow,.socials a,.project-link,.contact-info a{color:var(--lime)}
+.leetcode{background:linear-gradient(125deg,#622851,#292041 64%,#123e4a);border:1px solid rgba(255,101,173,.32);box-shadow:var(--shadow)}
+.leetcode .section-kicker{color:var(--lime)}
+.leetcode .button{background:var(--lime);border-color:var(--lime);color:#102126}
+.lc-number{border-color:rgba(255,255,255,.19);background:rgba(255,255,255,.055)}
+.contact{background:linear-gradient(125deg,rgba(98,34,78,.96),rgba(26,25,51,.97) 67%,rgba(16,54,62,.96));border-color:rgba(255,101,173,.3);box-shadow:var(--shadow)}
+.contact h2{font-size:clamp(2.1rem,4.5vw,3.8rem)}
+.contact-info a{font-weight:750}
+.achievement-book{--book-paper:#17182e;--book-paper-edge:#ff67ad;--book-ink:#f8f2fa;--book-muted:#c0bbcd;--book-accent:#ff80b7;border-color:rgba(255,101,173,.36);background:linear-gradient(135deg,#39204b,#16182e 58%,#123743);box-shadow:0 24px 60px rgba(0,0,0,.36)}
+.achievement-book::before{background:linear-gradient(90deg,rgba(15,16,38,.06),rgba(15,16,38,.44) 48%,rgba(114,238,230,.16) 52%,rgba(15,16,38,.08))}
+.book-topline,.book-controls{color:#f3dfef}
+.book-topline i,.book-edition b,.book-page-foot span{color:var(--lime)}
+.book-edition,.book-control-label,.book-reading-status{color:rgba(243,236,248,.62)}
+.book-page{background:linear-gradient(100deg,rgba(255,255,255,.035),transparent 16%),repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0,rgba(255,255,255,.018) 1px,transparent 1px,transparent 5px),var(--book-paper);border-color:rgba(221,199,247,.2)}
+.book-page::before{border-color:rgba(255,101,173,.2)}
+.book-page-number{color:rgba(255,101,173,.34)}
+.book-page-left,.book-page-right{box-shadow:inset 0 0 24px rgba(0,0,0,.14)}
+.book-page-left.is-current,.book-page-right.is-current{box-shadow:0 15px 35px rgba(0,0,0,.25),inset 0 0 0 1px rgba(114,238,230,.12)}
+.book-entries li{border-top-color:rgba(192,187,205,.2)}
+.book-tab{border-color:rgba(243,236,248,.2);background:rgba(255,255,255,.04);color:#f3dfef}
+.book-tab:hover{border-color:rgba(114,238,230,.65)}
+.book-tab.is-selected{background:var(--green);border-color:var(--green);color:#240e26}
+footer{color:#aaa8be}
+.socials a:hover,.project-link:hover,.contact-info a:hover{color:#fff}
+@media(max-width:850px){
+  .hero{grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr);gap:26px}
+  .hero-aside{padding:20px}
+}
+@media(max-width:620px){
+  body::before{background-position:center top;background-size:auto,auto,cover,auto;background-attachment:scroll,scroll,scroll,scroll}
+  .hero{grid-template-columns:1fr;min-height:0;padding:44px 0 74px}
+  .hero h1{font-size:clamp(3.55rem,15vw,5.6rem);line-height:.82}
+  .hero-aside{margin-top:0}
+  .hero::after{right:auto;left:0;bottom:27px;font-size:.58rem}
+  main>section:not(#leetcode):not(#contact)>.wrap{background:rgba(14,17,35,.96)}
+  .project-cover{min-height:145px}
+  .book-page{background-color:var(--book-paper)}
+}
+@media(prefers-reduced-motion:reduce){body::before{background-attachment:scroll,scroll,scroll,scroll}}
 </style>
 </head>
 <body>
@@ -227,14 +345,14 @@ main>section:not(#leetcode):not(#contact)>.wrap{background:rgba(13,14,14,.84);ba
   <div class="wrap" id="home">
     <section class="hero" style="border:0">
       <div class="hero-content">
-        <span class="eyebrow">Computer Science Student · Backend Developer</span>
+        <span class="eyebrow">Player profile · Vice City edition</span>
         <h1>Aditya<br><span>Pratap Singh</span></h1>
         <p class="hero-role">I’m a <span class="rotating-word" id="rotatingWord" aria-label="Backend Developer">Backend Developer</span></p>
         <p class="hero-copy">I build practical applications with Java and Spring, and keep sharpening my problem-solving skills through competitive programming.</p>
         <div class="hero-meta"><span class="pill">B.Tech CSE · AITR, Indore</span><span class="pill">Class of 2028</span><span class="pill">Open to learning and building</span></div>
         <div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a class="button light" href="mailto:adityapratap240610@acropolis.in">Get in touch</a></div>
       </div>
-      <aside class="hero-aside" aria-label="Profile details"><span class="hero-side-label">AT A GLANCE</span><div class="detail-list hero-details"><div class="detail"><span>Focus</span><strong>Java · Spring · DSA</strong></div><div class="detail"><span>Strengths</span><strong>Consistency · Time management</strong></div><div class="detail"><span>Based in</span><strong>Madhya Pradesh, India</strong></div><div class="detail"><span>Current track</span><strong>Blind 75 &amp; NeetCode 150</strong></div></div></aside>
+      <aside class="hero-aside" aria-label="Profile details"><span class="hero-side-label">MISSION INTEL · PLAYER 001</span><div class="detail-list hero-details"><div class="detail"><span>Focus</span><strong>Java · Spring · DSA</strong></div><div class="detail"><span>Strengths</span><strong>Consistency · Time management</strong></div><div class="detail"><span>Based in</span><strong>Madhya Pradesh, India</strong></div><div class="detail"><span>Current track</span><strong>Blind 75 &amp; NeetCode 150</strong></div></div></aside>
     </section>
   </div>
 
